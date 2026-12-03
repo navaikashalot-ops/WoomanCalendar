@@ -124,4 +124,8 @@
     <string name="lock_title">Календарь заблокирован</string>
     <string name="lock_hint">Откройте его отпечатком пальца, лицом или PIN-кодом телефона</string>
     <string name="lock_unlock">Разблокировать</string>
+    <string name="migrate_title">Переходите с версии с GitHub?</string>
+    <string name="migrate_text">Это отдельное приложение, поэтому данные не перенесутся сами. В старом: Настройки → Резервная копия → Создать файл копии. Здесь: пройдите короткую настройку, затем Настройки → Восстановить из файла.</string>
+    <string name="migrate_ok">Понятно</string>
+    <string name="push_channel">Новости и советы</string>
 </resources>

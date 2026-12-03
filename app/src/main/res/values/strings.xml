@@ -124,4 +124,8 @@
     <string name="lock_title">The calendar is locked</string>
     <string name="lock_hint">Use your fingerprint, face or phone PIN to open it</string>
     <string name="lock_unlock">Unlock</string>
+    <string name="migrate_title">Moving from the GitHub version?</string>
+    <string name="migrate_text">This is a separate app, so your data won\'t carry over automatically. In the old app: Settings → Backup → Create backup file. Here: finish the short setup, then Settings → Restore from file.</string>
+    <string name="migrate_ok">Got it</string>
+    <string name="push_channel">News and tips</string>
 </resources>

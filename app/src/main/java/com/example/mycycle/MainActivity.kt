@@ -12,6 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
+import com.example.mycycle.store.Store
 import com.example.mycycle.ui.LockScreen
 import com.example.mycycle.ui.MainScreen
 import com.example.mycycle.ui.theme.PeonyTheme
@@ -45,6 +46,7 @@ class MainActivity : FragmentActivity() {
         super.onStart()
         lock.onForeground()
         if (lock.locked.value) lock.authenticate(this)
+        Store.onActivityStart(this)
     }
 
     override fun onStop() {

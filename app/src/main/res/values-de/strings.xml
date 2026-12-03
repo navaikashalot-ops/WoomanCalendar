@@ -124,4 +124,8 @@
     <string name="lock_title">Der Kalender ist gesperrt</string>
     <string name="lock_hint">Öffne ihn mit Fingerabdruck, Gesicht oder Telefon-PIN</string>
     <string name="lock_unlock">Entsperren</string>
+    <string name="migrate_title">Wechsel von der GitHub-Version?</string>
+    <string name="migrate_text">Dies ist eine eigene App, deine Daten werden nicht automatisch übernommen. In der alten App: Einstellungen → Sicherung → Sicherungsdatei erstellen. Hier: kurze Einrichtung abschließen, dann Einstellungen → Aus Datei wiederherstellen.</string>
+    <string name="migrate_ok">Verstanden</string>
+    <string name="push_channel">Neuigkeiten und Tipps</string>
 </resources>

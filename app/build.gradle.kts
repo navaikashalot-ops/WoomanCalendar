@@ -35,6 +35,24 @@ android {
         }
     }
 
+    // Два варианта одного приложения:
+    //  github  — APK с GitHub, прежний applicationId (обновляется поверх с данными);
+    //  rustore — для магазина RuStore, свой applicationId и RuStore SDK (обновления, отзывы, пуши).
+    // Для Android это РАЗНЫЕ приложения: данные переносятся файлом резервной копии.
+    flavorDimensions += "store"
+    productFlavors {
+        create("github") {
+            dimension = "store"
+        }
+        create("rustore") {
+            dimension = "store"
+            // НЕ МЕНЯТЬ после первой публикации в RuStore.
+            applicationId = "ru.woomancalendar.app"
+            // ID проекта пушей из консоли RuStore (секрет RUSTORE_PUSH_PROJECT_ID). Пусто — пуши выключены, остальное работает.
+            manifestPlaceholders["rustorePushProjectId"] = System.getenv("RUSTORE_PUSH_PROJECT_ID") ?: ""
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -79,6 +97,11 @@ dependencies {
     ksp("androidx.room:room-compiler:2.6.1")
 
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
+
+    "rustoreImplementation"(platform("ru.rustore.sdk:bom:2026.10.01"))
+    "rustoreImplementation"("ru.rustore.sdk:appupdate")
+    "rustoreImplementation"("ru.rustore.sdk:review")
+    "rustoreImplementation"("ru.rustore.sdk:pushclient:7.6.1")
 
     testImplementation("junit:junit:4.13.2")
 }

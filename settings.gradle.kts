@@ -10,6 +10,8 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        // RuStore SDK (старый artifactory-external.vkpartner.ru отключён 30.09.2026)
+        maven("https://nexus-external.rustore.ru/repository/maven-rustore-exposed")
     }
 }
 rootProject.name = "MyCycle"

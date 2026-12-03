@@ -24,7 +24,7 @@ jobs:
           gradle-version: "8.7"
 
       - name: Unit tests
-        run: gradle :app:testDebugUnitTest --no-daemon
+        run: gradle :app:testGithubDebugUnitTest --no-daemon
 
       - name: Decode keystore
         env:
@@ -37,21 +37,26 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
           echo "KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
 
-      - name: Build release APK
+      # Две сборки: обычная (GitHub) и для магазина RuStore (свой applicationId + RuStore SDK).
+      - name: Build release APKs
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: gradle :app:assembleRelease --no-daemon
+          RUSTORE_PUSH_PROJECT_ID: ${{ secrets.RUSTORE_PUSH_PROJECT_ID }}
+        run: gradle :app:assembleGithubRelease :app:assembleRustoreRelease --no-daemon
 
       - name: Rename APK
         run: |
-          cp app/build/outputs/apk/release/app-release.apk "WoomanCalendar-${{ github.run_number }}.apk"
+          cp app/build/outputs/apk/github/release/app-github-release.apk "WoomanCalendar-${{ github.run_number }}.apk"
+          cp app/build/outputs/apk/rustore/release/app-rustore-release.apk "WoomanCalendar-RuStore-${{ github.run_number }}.apk"
 
       - uses: actions/upload-artifact@v4
         with:
           name: WoomanCalendar-apk
-          path: WoomanCalendar-${{ github.run_number }}.apk
+          path: |
+            WoomanCalendar-${{ github.run_number }}.apk
+            WoomanCalendar-RuStore-${{ github.run_number }}.apk
 
       - name: Publish release (скачать APK прямо на телефон)
         if: github.ref == 'refs/heads/main'
@@ -59,4 +64,6 @@ jobs:
         with:
           tag_name: build-${{ github.run_number }}
           name: Сборка ${{ github.run_number }}
-          files: WoomanCalendar-${{ github.run_number }}.apk
+          files: |
+            WoomanCalendar-${{ github.run_number }}.apk
+            WoomanCalendar-RuStore-${{ github.run_number }}.apk

@@ -124,4 +124,8 @@
     <string name="lock_title">El calendario está bloqueado</string>
     <string name="lock_hint">Ábrelo con tu huella, tu cara o el PIN del teléfono</string>
     <string name="lock_unlock">Desbloquear</string>
+    <string name="migrate_title">¿Vienes de la versión de GitHub?</string>
+    <string name="migrate_text">Es una app aparte, así que tus datos no se pasan solos. En la app antigua: Ajustes → Copia → Crear archivo de copia. Aquí: completa la configuración breve y luego Ajustes → Restaurar desde archivo.</string>
+    <string name="migrate_ok">Entendido</string>
+    <string name="push_channel">Novedades y consejos</string>
 </resources>

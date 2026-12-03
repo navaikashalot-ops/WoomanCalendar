@@ -47,6 +47,7 @@ import com.example.mycycle.R
 import com.example.mycycle.data.OnboardingMode
 import com.example.mycycle.ui.calendar.CalendarScreen
 import com.example.mycycle.ui.onboarding.OnboardingScreen
+import com.example.mycycle.store.Store
 import com.example.mycycle.ui.settings.SettingsScreen
 
 @Composable
@@ -57,6 +58,7 @@ fun MainScreen(vm: MainViewModel) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
 
     if (!state.loaded) return
+    Store.Notice(firstRun = state.onboarding != OnboardingMode.NONE)
     if (state.onboarding != OnboardingMode.NONE) {
         OnboardingScreen(mode = state.onboarding) { name, avatar, lastStart, cycleLen, periodLen ->
             if (state.onboarding == OnboardingMode.PROFILE_ONLY) {
