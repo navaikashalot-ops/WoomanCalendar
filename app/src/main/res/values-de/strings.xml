@@ -115,4 +115,13 @@
     <string name="rem_time">Uhrzeit</string>
     <string name="rem_denied">Benachrichtigungen sind für die App deaktiviert. Erlaube sie in den Telefoneinstellungen.</string>
     <string name="rem_ok">OK</string>
+    <string name="lock_card_title">Zugangsschutz</string>
+    <string name="lock_enable">Fingerabdruck, Gesicht oder PIN abfragen</string>
+    <string name="lock_desc">Nutzt die Bildschirmsperre des Telefons. Die App fragt beim Start und nach einer Minute im Hintergrund danach; in den letzten Apps ist der Kalender verborgen.</string>
+    <string name="lock_unavailable">Richte zuerst eine Bildschirmsperre (PIN, Muster oder Passwort) in den Telefoneinstellungen ein.</string>
+    <string name="lock_prompt_title">Zykluskalender</string>
+    <string name="lock_prompt_subtitle">Bestätige, dass du es bist</string>
+    <string name="lock_title">Der Kalender ist gesperrt</string>
+    <string name="lock_hint">Öffne ihn mit Fingerabdruck, Gesicht oder Telefon-PIN</string>
+    <string name="lock_unlock">Entsperren</string>
 </resources>

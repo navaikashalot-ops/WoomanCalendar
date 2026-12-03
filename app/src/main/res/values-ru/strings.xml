@@ -115,4 +115,13 @@
     <string name="rem_time">Время</string>
     <string name="rem_denied">Уведомления для приложения выключены. Разрешите их в настройках телефона.</string>
     <string name="rem_ok">Готово</string>
+    <string name="lock_card_title">Защита входа</string>
+    <string name="lock_enable">Вход по отпечатку, лицу или PIN-коду</string>
+    <string name="lock_desc">Используется блокировка экрана телефона. Приложение спросит её при запуске и если было свёрнуто дольше минуты; в «недавних» календарь не виден.</string>
+    <string name="lock_unavailable">Сначала настройте блокировку экрана (PIN, графический ключ или пароль) в настройках телефона.</string>
+    <string name="lock_prompt_title">Календарь цикла</string>
+    <string name="lock_prompt_subtitle">Подтвердите, что это вы</string>
+    <string name="lock_title">Календарь заблокирован</string>
+    <string name="lock_hint">Откройте его отпечатком пальца, лицом или PIN-кодом телефона</string>
+    <string name="lock_unlock">Разблокировать</string>
 </resources>

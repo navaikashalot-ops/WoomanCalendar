@@ -122,6 +122,10 @@ fun SettingsScreen(state: UiState, info: BackupInfo, vm: MainViewModel) {
             ) { Text(stringResource(R.string.set_save), fontWeight = FontWeight.Bold) }
         }
 
+        SettingsCard(stringResource(R.string.lock_card_title)) {
+            LockCard()
+        }
+
         SettingsCard(stringResource(R.string.rem_card_title)) {
             ReminderCard(reminder, vm::updateReminder) { label, value, min, max, onChange ->
                 Stepper(label, value, min, max, onChange)

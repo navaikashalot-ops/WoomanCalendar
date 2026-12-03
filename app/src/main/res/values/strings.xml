@@ -115,4 +115,13 @@
     <string name="rem_time">Time</string>
     <string name="rem_denied">Notifications are turned off for this app. Allow them in the phone settings.</string>
     <string name="rem_ok">OK</string>
+    <string name="lock_card_title">Sign-in protection</string>
+    <string name="lock_enable">Ask for fingerprint, face or PIN</string>
+    <string name="lock_desc">Uses your phone screen lock. The app asks for it on launch and after being in the background for a minute; the calendar is hidden in recent apps.</string>
+    <string name="lock_unavailable">Set up a screen lock (PIN, pattern or password) in the phone settings first.</string>
+    <string name="lock_prompt_title">Cycle calendar</string>
+    <string name="lock_prompt_subtitle">Confirm it is you</string>
+    <string name="lock_title">The calendar is locked</string>
+    <string name="lock_hint">Use your fingerprint, face or phone PIN to open it</string>
+    <string name="lock_unlock">Unlock</string>
 </resources>

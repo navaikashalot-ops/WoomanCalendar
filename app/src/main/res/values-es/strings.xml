@@ -115,4 +115,13 @@
     <string name="rem_time">Hora</string>
     <string name="rem_denied">Las notificaciones están desactivadas para la app. Actívalas en los ajustes del teléfono.</string>
     <string name="rem_ok">Aceptar</string>
+    <string name="lock_card_title">Protección de acceso</string>
+    <string name="lock_enable">Pedir huella, cara o PIN</string>
+    <string name="lock_desc">Usa el bloqueo de pantalla del teléfono. La app lo pide al abrirse y tras un minuto en segundo plano; el calendario se oculta en las apps recientes.</string>
+    <string name="lock_unavailable">Primero configura un bloqueo de pantalla (PIN, patrón o contraseña) en los ajustes del teléfono.</string>
+    <string name="lock_prompt_title">Calendario del ciclo</string>
+    <string name="lock_prompt_subtitle">Confirma que eres tú</string>
+    <string name="lock_title">El calendario está bloqueado</string>
+    <string name="lock_hint">Ábrelo con tu huella, tu cara o el PIN del teléfono</string>
+    <string name="lock_unlock">Desbloquear</string>
 </resources>
